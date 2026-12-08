@@ -35,11 +35,11 @@ export function HealthyChurchTool() {
 
 const s = StyleSheet.create({
   wrap: { paddingVertical: space[4], alignItems: 'center' },
-  fingerRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 6 },
-  fingerCol: { width: 60, alignItems: 'center' },
+  fingerRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 2 },
+  fingerCol: { width: 70, alignItems: 'center' },
   finger: { width: 22, backgroundColor: colors.accent, borderRadius: 11 },
-  palm: { width: 318, height: 46, backgroundColor: colors.accent700, borderRadius: 8, marginTop: -8 },
-  labelRow: { flexDirection: 'row', gap: 6, marginTop: space[2] },
-  label: { width: 60, fontSize: 11, lineHeight: 14, color: 'rgba(32,30,29,0.65)', textAlign: 'center' },
+  palm: { width: 358, height: 46, backgroundColor: colors.accent700, borderRadius: 8, marginTop: -8 },
+  labelRow: { flexDirection: 'row', gap: 2, marginTop: space[2] },
+  label: { width: 70, fontSize: 10, lineHeight: 13, color: 'rgba(32,30,29,0.65)', textAlign: 'center' },
   caption: { fontSize: 12, color: 'rgba(32,30,29,0.55)', marginTop: space[3], textAlign: 'center', maxWidth: 260 },
 });
