@@ -64,7 +64,32 @@ export const PACKS: VersePack[] = [
     attribution:
       'Unlocked Literal Bible, Wycliffe Associates. Licensed under Creative Commons Attribution-ShareAlike 4.0 International. Available at bibleineverylanguage.org.',
     sourceUrl: 'https://content.bibletranslationtools.org',
-    text: {},
+    text: {
+      e1: 'Therefore, my dear brothers, be steadfast and immovable. Always abound in the work of the Lord, because you know that your work in the Lord is not in vain.',
+      p11: 'Therefore urgently pray to the Lord of the harvest, so that he may send out laborers into his harvest."',
+      p12: 'But Jesus did not permit him, but said to him, "Go to your house and to your people and tell them what the Lord has done for you, and how he has shown you mercy."',
+      e2: 'He who goes out weeping, carrying seed for sowing, will return again with shouts of joy, bringing his bundles of grain with him.',
+      p13: 'If a person of peace is there, your peace will rest upon him, but if not, it will return to you.',
+      p14: 'Commit your works to Yahweh and your plans will succeed.',
+      e3: 'Let us not become weary in doing good, for at the right time we will gather in a harvest, if we do not give up.',
+      p21: 'Instead, set apart the Lord Christ in your hearts as holy. Always be ready to answer everyone who asks you why you have confidence in God. Do this with meekness and respect.',
+      p22: 'For I am not ashamed of the gospel, for it is the power of God for salvation for everyone who believes, for the Jew first and for the Greek.',
+      e4: 'I planted, Apollos watered, but God gave the growth.',
+      p23: '"Listen, the farmer went out to sow his seed.',
+      p24: 'Thereafter every day, in the temple and from house to house, they were continuously teaching and proclaiming Jesus as the Christ.',
+      e5: 'He also said, "The kingdom of God is like a man who sows his seed on the ground. He sleeps at night and gets up by day, and the seed sprouts and grows, though he does not know how.',
+      p31: 'So we are appointed as representatives of Christ, as though God were making his appeal through us. We plead with you, for the sake of Christ: "Be reconciled to God!"',
+      p32: "They continued in the apostles' teaching and fellowship, in the breaking of bread and in prayers.",
+      p33: 'Teach them to obey all the things that I have commanded you. See, I am with you always, even to the end of the age."',
+      p34: 'Now these people were more noble than those in Thessalonica, for they received the word with all readiness of mind, examining the scriptures daily to see whether these things were so.',
+      p41: 'All who believed were together and had all things in common, and they sold their property and possessions and distributed them to all, according to the needs anyone had.',
+      p42: 'Then Peter said to them, "Repent and be baptized, each of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit."',
+      p43: 'When they had appointed for them elders in every church, and had prayed with fasting, they entrusted them to the Lord, in whom they had believed.',
+      p44: 'Religion that is pure and unspoiled before our God and Father is to help the fatherless and widows in their affliction, and to keep oneself unstained by the world.',
+      p51: 'He appointed the twelve (whom he named apostles) so that they might be with him and he might send them to proclaim the message,',
+      p52: 'The things you heard from me among many witnesses, entrust them to faithful people who will be able to teach others also.',
+      p54: 'For from you the word of the Lord has rung out, and not only in Macedonia and Achaia—everywhere your faith in God has gone out. Therefore we do not need to say anything about it.',
+    },
   },
   {
     id: 'tl-ulb',
@@ -76,19 +101,32 @@ export const PACKS: VersePack[] = [
     attribution:
       'Unlocked Literal Bible, Wycliffe Associates. Licensed under Creative Commons Attribution-ShareAlike 4.0 International. Available at bibleineverylanguage.org.',
     sourceUrl: 'https://content.bibletranslationtools.org',
-    text: {},
-  },
-  {
-    id: 'tl-asnd',
-    name: 'Ang Salita ng Diyos',
-    shortName: 'ASND',
-    language: 'Tagalog',
-    bundled: false,
-    license: 'CC BY-SA 4.0',
-    attribution:
-      'Biblica® Open Ang Salita ng Diyos™. Copyright © 2009, 2011, 2014 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Licensed under Creative Commons Attribution-ShareAlike 4.0 International.',
-    sourceUrl: 'https://open.bible',
-    text: {},
+    text: {
+      e1: 'Kaya nga, aking mga minamahal na kapatid, maging matatag kayo at huwag patitinag. Lagi kayong managana sa gawain ng Panginoon, dahil alam ninyong ang inyong gawain sa Panginoon ay hindi mawawalan ng kabuluhan.',
+      p11: 'Kaya madaliin ninyong idalangin sa Panginoon ng pag-aani, upang makapagpadala siya ng mga manggagawa sa kaniyang anihan."',
+      p12: 'Ngunit hindi siya pumayag dito, subalit sinabi niya sa kaniya, "Umuwi ka sa iyong bahay at sa mga kasama mo, at sabihin mo sa kanila kung ano ang ginawa ng Panginoon para sa iyo at kung paano ka niya kinahabagan."',
+      e2: 'Siyang umiiyak na lumabas, dala-dala ang binhing ihahasik, babalik muli nang may sigaw ng kagalakan, dala-dala ang kaniyang mga bungkos.',
+      p13: 'Kung ang isang taong payapa ay naroon, ang inyong kapayapaan ay mapapasakaniya, ngunit kung hindi, ito ay babalik sa iyo.',
+      p14: 'Ipagkatiwala mo ang iyong mga gawain kay Yahweh at magtatagumpay ang mga balak mo.',
+      e3: 'Hindi tayo dapat mapagod sa paggawa ng mabuti, dahil sa takdang panahon magkakaroon tayo ng ani kung hindi tayo susuko.',
+      p21: 'Sa halip, ibukod-tangi niyo ang Panginoong Cristo sa inyong mga puso bilang banal. Lagi kayong maging handa na sagutin ang bawat nagtatanong sa inyo kung bakit mayroon kayong pagtitiwala sa Diyos. Gawin ninyo ito nang may kahinahunan at paggalang.',
+      p22: 'Sapagkat hindi ko ikinahihiya ang ebanghelyo, sapagkat ito ang kapangyarihan ng Diyos upang iligtas ang sinumang sumasampalataya, una ay sa Judio at gayon din sa Griyego.',
+      e4: 'Ako ang nagtanim, si Apolos ang nagdilig, ngunit ang Diyos ang nagpapalago.',
+      p23: '"Makinig kayo, lumabas ang manghahasik upang maghasik.',
+      p24: 'Pagkatapos noon araw-araw sa templo at sa bawat bahay, sila ay patuloy na nagtuturo at ipinapangaral si Jesus bilang Cristo.',
+      e5: 'At sinabi niya, "Ang kaharian ng Diyos ay tulad ng isang taong naghasik ng kaniyang binhi sa lupa. Sa gabi siya ay natutulog at sa umaga siya ay bumabangon, at ang binhi ay sumisibol at tumutubo, ngunit hindi niya alam kung paano.',
+      p31: 'Kaya kami ay itinalaga bilang mga kinatawan ni Cristo, na para bang ang Diyos mismo ang nakikipag-usap sa inyo sa pamamagitan namin. Ipinakikiusap namin sa inyo, alang-alang kay Cristo: "Makipagkasundo kayo sa Diyos!"',
+      p32: 'Nagpatuloy sila sa mga katuruan ng mga apostol at pagsasama-sama, sa pagpipira-piraso ng tinapay at sa pananalangin.',
+      p33: 'Turuan sila na sumunod sa lahat ng mga iniutos ko sa inyo. At pakinggan ninyo, Ako ay laging nasa inyo, maging sa katapusan ng mundo."',
+      p34: 'Ngayon ang mga taong ito ay mas matalino kaysa sa mga taga Tesalonica, dahil tinanggap nila ang salita nang may kahandaan ng isip, nagsasaliksik ng mga kasulatan araw araw, upang makita kung ang mga bagay na ito ay totoo.',
+      p41: 'Ang lahat ng nanampalataya ay nagsama-sama at ibinahagi ang kanilang mga ari-arian, at ipinagbili nila ang kanilang mga pag-aari at mga ari-arian at ipinamahagi sa lahat, ayon sa pangangailangan ng bawat-isa.',
+      p42: 'At sinabi ni Pedro sa kanila, "Magsisi at magpabautismo, ang bawat isa sa inyo sa pangalan ni Jesu-Cristo para sa kapatawaran ng inyong mga kasalanan, at inyong tatanggapin ang kaloob ng Banal na Espiritu."',
+      p43: 'Nang makapagtalaga sila ng mga nakatatanda sa bawat kapulungan ng mga mananampalataya, at makapanalangin na may pag-aayuno, ipinagkatiwala nila sila sa Panginoon na kanilang pinaniniwalaan.',
+      p44: 'Ito ay dalisay at walang karumihang relihiyon sa harap ng ating Diyos at Ama: para tulungan ang mga walang ama at balo sa kanilang kapighatian, at para pangalagaan ang sarili mula sa katiwaliaan ng mundo.',
+      p51: 'Itinalaga niya ang Labindalawa (na tinawag niyang mga apostol) para sila ay makasama niya at maaari niya silang isugo upang mangaral,',
+      p52: 'At ang mga bagay na narinig mo sa akin kasama ng maraming saksi, ipagkatiwala mo ang mga ito sa mga tapat na tao na kaya ring magturo sa iba.',
+      p54: 'Sapagkat mula sa inyo ang salita ng Panginoon ay lumaganap, at hindi lamang sa Macedonia at Acaya. Kundi, sa lahat ng dako kung saan ang inyong pananampalataya sa Diyos ay naibalita. Bilang resulta, hindi na namin kailangang magsalita ng ano pa man.',
+    },
   },
 ];
 
@@ -179,4 +217,17 @@ export function verseTextForId(id: string, packId: string) {
     source: FALLBACK_SOURCE,
     usedFallback: true,
   };
+}
+
+// Same lookup as verseForDate, but by a specific verse id rather than today's date.
+// Used by a coach picking a verse to send, from the same 24-verse bank.
+export function textForVerseId(verseId: string, packId: string) {
+  const verse = DAILY_VERSES.find((v) => v.id === verseId);
+  if (!verse) return null;
+  const pack = packById(packId) || PACKS[0];
+  const own = pack.text[verse.id];
+  if (own) {
+    return { verse, text: own, source: { shortName: pack.shortName, attribution: pack.attribution }, usedFallback: false };
+  }
+  return { verse, text: FALLBACK_TEXT[verse.id], source: FALLBACK_SOURCE, usedFallback: true };
 }
