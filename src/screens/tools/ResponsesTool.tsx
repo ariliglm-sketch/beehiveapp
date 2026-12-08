@@ -36,7 +36,7 @@ export function ResponsesTool() {
 
 const s = StyleSheet.create({
   wrap: { paddingVertical: space[4], alignItems: 'center' },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', width: 280, gap: space[2] },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', width: 300, gap: space[2] },
   cell: {
     width: 136,
     height: 92,

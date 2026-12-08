@@ -29,10 +29,10 @@ export function LevelsTool() {
 
 const s = StyleSheet.create({
   wrap: { paddingVertical: space[4], alignItems: 'center' },
-  stairRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 4 },
-  stepCol: { width: 48, alignItems: 'center' },
+  stairRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 2 },
+  stepCol: { width: 68, alignItems: 'center' },
   step: { width: 44, backgroundColor: colors.accent, borderTopLeftRadius: 4, borderTopRightRadius: 4, alignItems: 'center', justifyContent: 'flex-start', paddingTop: 4 },
   stepN: { fontFamily: fonts.heading, fontWeight: '600', fontSize: 13, color: colors.bg },
-  labelRow: { flexDirection: 'row', gap: 4, marginTop: space[2] },
-  label: { width: 48, fontSize: 10, lineHeight: 13, color: 'rgba(32,30,29,0.65)', textAlign: 'center' },
+  labelRow: { flexDirection: 'row', gap: 2, marginTop: space[2] },
+  label: { width: 68, fontSize: 10, lineHeight: 13, color: 'rgba(32,30,29,0.65)', textAlign: 'center' },
 });
